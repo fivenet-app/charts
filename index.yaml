@@ -2,6 +2,21 @@ apiVersion: v1
 entries:
   fivenet:
   - apiVersion: v2
+    appVersion: v2026.12.2
+    created: "2026-12-30T16:52:49.283679196Z"
+    dependencies:
+    - condition: nats.enabled
+      name: nats
+      repository: https://nats-io.github.io/k8s/helm/charts/
+      version: 2.15.4
+    description: A Helm chart for FiveNet
+    digest: 7439d124811e9b674dec2c38153e721525192e1856892f456083a8a47a65ff07
+    name: fivenet
+    type: application
+    urls:
+    - https://github.com/fivenet-app/charts/releases/download/fivenet-0.31.1/fivenet-0.31.1.tgz
+    version: 0.31.1
+  - apiVersion: v2
     appVersion: v2026.12.1
     created: "2026-12-22T12:01:35.49299871Z"
     dependencies:
@@ -2733,4 +2748,4 @@ entries:
     urls:
     - https://github.com/fivenet-app/charts/releases/download/iconify-0.1.0/iconify-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-22T12:01:35.493259574Z"
+generated: "2026-12-30T16:52:49.283968152Z"
